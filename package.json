@@ -1,0 +1,10 @@
+{
+  "name": "zestwell-citrus-season",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "start": "node dev.mjs"
+  }
+}
